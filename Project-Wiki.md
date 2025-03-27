@@ -25,3 +25,12 @@ Follow these steps to set up the project:
 1. Clone the repository:
    ```bash
    git clone https://github.com/username/repository.git
+
+
+## 📊 Summary Table
+
+| Feature Name           | Description                      | Status        |
+|------------------------|----------------------------------|---------------|
+| User Authentication    | Provides secure login features. | In Progress   |
+| Real-Time Notifications| Sends updates in real-time.      | Completed     |
+| Cross-Platform Support | Works across all devices.        | Under Review  |
